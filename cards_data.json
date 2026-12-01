@@ -1,5 +1,5 @@
 {
-  "version": "2026.24",
+  "version": "2026.25",
   "cards": [
     {
       "id": "amex_platinum_personal",
@@ -30,7 +30,7 @@
             }
           ],
           "is_enrollment_required": false,
-          "notes": "Requires prepaid booking through Amex Travel. The Hotel Collection requires a 2-night minimum stay. Updated September 2025."
+          "notes": "Requires prepaid booking through Amex Travel. The Hotel Collection requires a 2-night minimum stay (starting January 1, 2027, Fine Hotels + Resorts bookings also require a 2-night minimum stay for this credit). Updated September 2025."
         },
         {
           "id": "amex_plat_airline_fee",
@@ -206,8 +206,8 @@
         {
           "id": "amex_plat_clear",
           "name": "CLEAR\u00ae Plus Credit",
-          "description": "Cover the cost of a CLEAR Plus membership ($209/year as of 2026).",
-          "value_amount": 209.0,
+          "description": "Up to $219 per calendar year in statement credits for an auto-renewing CLEAR+ membership (excluding taxes and fees).",
+          "value_amount": 219.0,
           "currency_symbol": "$",
           "reset_frequency": "annual",
           "reset_rule": "calendar_year",
@@ -264,7 +264,7 @@
       "perks": [
         {
           "name": "Centurion Lounge Access",
-          "description": "Complimentary access to The Centurion\u00ae Lounge network for the cardmember and up to 2 guests (or immediate family). Restrictions apply for non-Amex flight bookings.",
+          "description": "Complimentary access to The Centurion\u00ae Lounge network for the cardmember. Guests cost $50/adult ($30/child ages 2\u201317, max 2 guests) unless you spend $75,000+ in eligible purchases in a calendar year to unlock up to 2 complimentary guests. All guests must travel on the same flight as the cardmember.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -285,6 +285,11 @@
         {
           "name": "Hilton Honors Gold Status",
           "description": "Complimentary Gold status with Hilton Honors. Enrollment required.",
+          "icon": "crown.fill"
+        },
+        {
+          "name": "Leaders Club Sterling Status",
+          "description": "Complimentary Leaders Club Sterling status from The Leading Hotels of the World\u00ae. Enrollment required.",
           "icon": "crown.fill"
         },
         {
@@ -434,9 +439,19 @@
       ],
       "perks": [
         {
-          "name": "Marriott Bonvoy Gold Elite Status",
-          "description": "Complimentary Gold Elite status when you spend $30,000 on the card in a calendar year. Enrollment required.",
-          "icon": "crown.fill"
+          "name": "Hertz Five Star\u00ae Status",
+          "description": "Complimentary Hertz Five Star\u00ae status \u2014 skip the counter at select locations, enjoy space-available vehicle upgrades, and add a spouse or domestic partner as an additional driver at no charge. Enrollment and Hertz Gold+ registration required.",
+          "icon": "car.fill"
+        },
+        {
+          "name": "5x Points on Prepaid Hotels",
+          "description": "Earn 5x Membership Rewards\u00ae points on prepaid hotels booked through AmexTravel.com or the Amex Travel App\u2122 (increased from 2x on April 30, 2026).",
+          "icon": "bed.double.fill"
+        },
+        {
+          "name": "The Hotel Collection Benefits",
+          "description": "On 2+ consecutive night stays booked via AmexTravel.com or the Amex Travel App\u2122: complimentary $100 on-property credit for eligible dining, spa, or resort charges and room upgrade upon arrival when available.",
+          "icon": "bed.double.fill"
         },
         {
           "name": "No Foreign Transaction Fees",
@@ -457,7 +472,7 @@
     },
     {
       "id": "amex_green_personal",
-      "name": "American Express\u00ae Green Card",
+      "name": "American Express\u00ae Classic Green Card",
       "issuer": "American Express",
       "image_asset_name": "card_amex_green",
       "annual_fee": 150,
@@ -465,8 +480,8 @@
         {
           "id": "amex_green_clear",
           "name": "CLEAR\u00ae Plus Credit",
-          "description": "Statement credit covering the cost of a CLEAR Plus membership.",
-          "value_amount": 209.0,
+          "description": "Up to $219 per calendar year in statement credits for an auto-renewing CLEAR+ membership (excluding taxes and fees).",
+          "value_amount": 219.0,
           "currency_symbol": "$",
           "reset_frequency": "annual",
           "reset_rule": "calendar_year",
@@ -476,6 +491,11 @@
         }
       ],
       "perks": [
+        {
+          "name": "Closed to New Applicants",
+          "description": "Closed to new applicants as of July 23, 2026, and renamed American Express\u00ae Classic Green Card on August 20, 2026. Existing cardholders retain their accounts, $150 annual fee, and benefits.",
+          "icon": "creditcard"
+        },
         {
           "name": "Trip Delay Insurance",
           "description": "Up to $300 per delayed trip (12+ hour delay) for food, lodging, or essentials, max 2 claims per 12-month period.",
@@ -561,7 +581,7 @@
             }
           ],
           "is_enrollment_required": false,
-          "notes": "The Hotel Collection requires a 2-night minimum. Effective Sept 18, 2025."
+          "notes": "The Hotel Collection requires a 2-night minimum stay (starting January 1, 2027, Fine Hotels + Resorts bookings also require a 2-night minimum stay for this credit). Effective Sept 18, 2025."
         },
         {
           "id": "amex_biz_plat_hilton",
@@ -586,6 +606,18 @@
           "category": "other",
           "is_enrollment_required": true,
           "notes": "Requires $600 minimum spend to trigger."
+        },
+        {
+          "id": "amex_biz_plat_chatgpt",
+          "name": "ChatGPT Business Credit",
+          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of ChatGPT Business subscriptions made directly with OpenAI.",
+          "value_amount": 300.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "other",
+          "is_enrollment_required": true,
+          "notes": "Added in 2026. Requires enrollment and U.S. ChatGPT Business billing directly with OpenAI (supports 1-seat $25/month or $240/year plans)."
         },
         {
           "id": "amex_biz_plat_indeed",
@@ -614,13 +646,25 @@
         {
           "id": "amex_biz_plat_clear",
           "name": "CLEAR\u00ae Plus Credit",
-          "description": "Statement credit covering the cost of a CLEAR Plus membership.",
-          "value_amount": 209.0,
+          "description": "Up to $219 per calendar year in statement credits for an auto-renewing CLEAR+ membership (excluding taxes and fees).",
+          "value_amount": 219.0,
           "currency_symbol": "$",
           "reset_frequency": "annual",
           "reset_rule": "calendar_year",
           "category": "other",
           "is_enrollment_required": true
+        },
+        {
+          "id": "amex_biz_plat_zo_credit",
+          "name": "ZO by Tishman Speyer Credit",
+          "description": "Up to $500 in statement credits each calendar year toward event space bookings at ZO or Studio locations and/or a ZO Dining Club membership.",
+          "value_amount": 500.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "other",
+          "is_enrollment_required": false,
+          "notes": "Added October 22, 2026. Activate complimentary ZO Membership online or in the ZO app and pay with the Business Platinum Card."
         },
         {
           "id": "amex_biz_plat_global_entry",
@@ -638,7 +682,7 @@
       "perks": [
         {
           "name": "Centurion Lounge Access",
-          "description": "Complimentary access to The Centurion Lounge network. Guest access policy changes apply from July 2026 (1 guest, same flight).",
+          "description": "Complimentary access to The Centurion\u00ae Lounge network for the cardmember. Guests cost $50/adult ($30/child ages 2\u201317, max 2 guests) unless you spend $75,000+ in eligible purchases in a calendar year to unlock up to 2 complimentary guests. Effective July 8, 2026, all guests must travel on the same flight as the cardmember.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -662,6 +706,11 @@
           "icon": "crown.fill"
         },
         {
+          "name": "Leaders Club Sterling Status",
+          "description": "Complimentary Leaders Club Sterling status from The Leading Hotels of the World\u00ae. Enrollment required.",
+          "icon": "crown.fill"
+        },
+        {
           "name": "Premium Car Rental Status",
           "description": "Elite status with Hertz, Avis, and National car rental programs. Enrollment required.",
           "icon": "car.fill"
@@ -680,6 +729,21 @@
           "name": "Business Platinum Concierge",
           "description": "24/7 concierge for travel, dining, and entertainment requests.",
           "icon": "phone.circle.fill"
+        },
+        {
+          "name": "ZO by Tishman Speyer Membership",
+          "description": "Complimentary ZO Membership (added October 22, 2026): unlimited access to participating ZO Clubhouses (with 4 guest day passes/week) and 4 complimentary day passes/month to U.S. ZO Studio coworking locations across 6 U.S. cities.",
+          "icon": "creditcard"
+        },
+        {
+          "name": "35% Airline Bonus",
+          "description": "Receive 35% of your Membership Rewards points back when using Pay with Points on AmexTravel.com for flights on your selected qualifying airline (up to 1,000,000 points back per calendar year).",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Cell Phone Protection",
+          "description": "Up to $800 per claim (max 2 claims per 12 months, $50 deductible) for damage or theft when you pay your prior month's wireless bill with the card.",
+          "icon": "iphone"
         }
       ]
     },
@@ -693,14 +757,15 @@
         {
           "id": "amex_biz_gold_flex_credit",
           "name": "Flexible Business Credit",
-          "description": "$20 monthly credit at FedEx, Grubhub, and office supply stores.",
+          "description": "Up to $20 monthly credit at Grubhub, U.S. office supply stores, and shipments at UPS.com.",
           "value_amount": 240.0,
           "currency_symbol": "$",
           "reset_frequency": "monthly",
           "reset_rule": "calendar_month",
           "category": "other",
           "monthly_cap": 20.0,
-          "is_enrollment_required": true
+          "is_enrollment_required": true,
+          "notes": "Effective October 1, 2026, UPS.com replaced FedEx as an eligible shipping partner (excludes The UPS Store locations and third-party services)."
         },
         {
           "id": "amex_biz_gold_walmart",
@@ -726,6 +791,18 @@
           "category": "other",
           "is_enrollment_required": true,
           "notes": "Added October 2025."
+        },
+        {
+          "id": "amex_biz_gold_chatgpt",
+          "name": "ChatGPT Business Credit",
+          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of ChatGPT Business subscriptions made directly with OpenAI.",
+          "value_amount": 300.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "other",
+          "is_enrollment_required": true,
+          "notes": "Added in 2026. Requires enrollment and U.S. ChatGPT Business billing directly with OpenAI (supports 1-seat $25/month or $240/year plans)."
         }
       ],
       "perks": [
@@ -811,8 +888,8 @@
         {
           "id": "amex_hilton_aspire_clear",
           "name": "CLEAR\u00ae Plus Credit",
-          "description": "Statement credit covering the cost of a CLEAR Plus membership.",
-          "value_amount": 209.0,
+          "description": "Up to $219 per calendar year in statement credits for an auto-renewing CLEAR+ membership (excluding taxes and fees).",
+          "value_amount": 219.0,
           "currency_symbol": "$",
           "reset_frequency": "annual",
           "reset_rule": "calendar_year",
@@ -851,11 +928,6 @@
           "icon": "crown.fill"
         },
         {
-          "name": "Priority Pass\u2122 Select (Unlimited)",
-          "description": "Complimentary Priority Pass Select with unlimited visits to 1,400+ airport lounges. Enrollment required.",
-          "icon": "airplane.circle.fill"
-        },
-        {
           "name": "No Foreign Transaction Fees",
           "description": "No fees on purchases made outside the U.S.",
           "icon": "globe"
@@ -866,9 +938,19 @@
           "icon": "shield.lefthalf.filled"
         },
         {
-          "name": "Premium Car Rental Status",
-          "description": "Elite status with Hertz, Avis, and National car rental programs. Enrollment required.",
+          "name": "National Car Rental\u00ae Emerald Club Executive\u00ae Status",
+          "description": "Complimentary National Car Rental\u00ae Emerald Club Executive\u00ae status, including Executive Area Access (for full-size reservations and above) in the U.S. and Canada. Enrollment required.",
           "icon": "car.fill"
+        },
+        {
+          "name": "$100 Property Credit (Waldorf Astoria & Conrad)",
+          "description": "Up to $100 property credit for qualifying charges on 2+ night stays at Waldorf Astoria\u00ae and Conrad\u00ae properties booked via HiltonHonorsAspireCard.com using the Aspire Card Benefit rate.",
+          "icon": "gift.fill"
+        },
+        {
+          "name": "Cell Phone Protection",
+          "description": "Up to $800 per claim (max 2 claims per 12 months, $50 deductible) for damage or theft when you pay your prior month's wireless bill with the card.",
+          "icon": "iphone"
         }
       ]
     },
@@ -892,6 +974,30 @@
           "is_enrollment_required": true
         },
         {
+          "id": "amex_delta_reserve_delta_stays",
+          "name": "Delta Stays Credit",
+          "description": "Up to $200 back per calendar year in statement credits on prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "value_amount": 200.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "hotel",
+          "is_enrollment_required": false
+        },
+        {
+          "id": "amex_delta_reserve_rideshare",
+          "name": "Rideshare Credit",
+          "description": "Up to $10 in statement credits each month ($120/year) on eligible U.S. rideshare purchases with select providers.",
+          "value_amount": 120.0,
+          "currency_symbol": "$",
+          "reset_frequency": "monthly",
+          "reset_rule": "calendar_month",
+          "category": "transport",
+          "monthly_cap": 10.0,
+          "is_enrollment_required": true,
+          "notes": "Enrollment required. Unused monthly credits do not roll over."
+        },
+        {
           "id": "amex_delta_reserve_global_entry",
           "name": "Global Entry / TSA PreCheck Credit",
           "description": "Up to $120 credit for Global Entry or TSA PreCheck application fees every 4 years.",
@@ -906,20 +1012,20 @@
         {
           "id": "amex_delta_reserve_companion",
           "name": "Annual Companion Certificate",
-          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip ticket in First, Comfort+, or Main Cabin within the U.S., Mexico, Caribbean, or Central America. Pay only taxes/fees ($80 domestic, $250 international max).",
+          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip ticket in Delta First, Delta Comfort, or Delta Main within the U.S., Mexico, Caribbean, or Central America (or the eligible flight portion of a Delta Vacations\u00ae package). Pay only government-imposed taxes/fees ($22\u2013$250).",
           "value_amount": 1.0,
           "currency_symbol": "companion",
           "reset_frequency": "annual",
           "reset_rule": "card_anniversary",
           "category": "airline",
           "is_enrollment_required": false,
-          "notes": "Auto-issued to your SkyMiles account after card renewal. Each certificate expires 1 year from issuance."
+          "notes": "Auto-issued to your SkyMiles account after card renewal. Each certificate expires 1 year from issuance. Delta Vacations redemption added June 4, 2026."
         }
       ],
       "perks": [
         {
           "name": "Delta Sky Club Access",
-          "description": "Complimentary Delta Sky Club access for the cardmember when flying same-day on Delta. Guest access requires a fee or sufficient MQD.",
+          "description": "15 Delta Sky Club\u00ae visits per Medallion Year when flying Delta (unlimited access after spending $75,000 in calendar-year purchases).",
           "icon": "airplane.circle.fill"
         },
         {
@@ -933,8 +1039,8 @@
           "icon": "bag.fill"
         },
         {
-          "name": "Priority Boarding",
-          "description": "Main Cabin 1 priority boarding on Delta-operated flights.",
+          "name": "Zone 5 Priority Boarding",
+          "description": "Zone 5 priority boarding on Delta-operated flights.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -956,6 +1062,26 @@
           "name": "No Foreign Transaction Fees",
           "description": "No fees on purchases made outside the U.S.",
           "icon": "globe"
+        },
+        {
+          "name": "MQD Headstart",
+          "description": "Receive $2,500 Medallion\u00ae Qualification Dollars each Medallion Qualification Year toward Delta Medallion status.",
+          "icon": "crown.fill"
+        },
+        {
+          "name": "TakeOff 15",
+          "description": "15% discount when booking Delta-operated Award Travel with miles on delta.com or in the Fly Delta app (taxes and fees excluded).",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Hertz President's Circle\u00ae Status",
+          "description": "Complimentary Hertz President's Circle\u00ae status when you enroll and link your Hertz Gold+\u00ae account at delta.com/hertz.",
+          "icon": "car.fill"
+        },
+        {
+          "name": "Cell Phone Protection",
+          "description": "Up to $800 per claim (max 2 claims per 12 months, $50 deductible) for damage or theft when you pay your prior month's wireless bill with the card.",
+          "icon": "iphone"
         }
       ]
     },
@@ -979,6 +1105,30 @@
           "is_enrollment_required": true
         },
         {
+          "id": "amex_delta_plat_delta_stays",
+          "name": "Delta Stays Credit",
+          "description": "Up to $150 back per calendar year in statement credits on prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "value_amount": 150.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "hotel",
+          "is_enrollment_required": false
+        },
+        {
+          "id": "amex_delta_plat_rideshare",
+          "name": "Rideshare Credit",
+          "description": "Up to $10 in statement credits each month ($120/year) on eligible U.S. rideshare purchases with select providers.",
+          "value_amount": 120.0,
+          "currency_symbol": "$",
+          "reset_frequency": "monthly",
+          "reset_rule": "calendar_month",
+          "category": "transport",
+          "monthly_cap": 10.0,
+          "is_enrollment_required": true,
+          "notes": "Enrollment required. Unused monthly credits do not roll over."
+        },
+        {
           "id": "amex_delta_plat_global_entry",
           "name": "Global Entry / TSA PreCheck Credit",
           "description": "Up to $120 credit for Global Entry or TSA PreCheck application fees every 4 years.",
@@ -993,14 +1143,14 @@
         {
           "id": "amex_delta_plat_companion",
           "name": "Annual Companion Certificate",
-          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip Main Cabin ticket within the U.S., Mexico, Caribbean, or Central America. Pay only taxes/fees ($80 domestic, $250 international max).",
+          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip Delta Main ticket within the U.S., Mexico, Caribbean, or Central America (or the eligible flight portion of a Delta Vacations\u00ae package). Pay only government-imposed taxes/fees ($22\u2013$250).",
           "value_amount": 1.0,
           "currency_symbol": "companion",
           "reset_frequency": "annual",
           "reset_rule": "card_anniversary",
           "category": "airline",
           "is_enrollment_required": false,
-          "notes": "Auto-issued to your SkyMiles account after card renewal (starting in year 2). Each certificate expires 1 year from issuance."
+          "notes": "Auto-issued to your SkyMiles account after card renewal (starting in year 2). Each certificate expires 1 year from issuance. Delta Vacations redemption added June 4, 2026."
         }
       ],
       "perks": [
@@ -1010,8 +1160,8 @@
           "icon": "bag.fill"
         },
         {
-          "name": "Priority Boarding",
-          "description": "Main Cabin 1 priority boarding on Delta-operated flights.",
+          "name": "Zone 5 Priority Boarding",
+          "description": "Zone 5 priority boarding on Delta-operated flights.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -1043,6 +1193,26 @@
           "name": "No Foreign Transaction Fees",
           "description": "No fees on purchases made outside the U.S.",
           "icon": "globe"
+        },
+        {
+          "name": "MQD Headstart",
+          "description": "Receive $2,500 Medallion\u00ae Qualification Dollars each Medallion Qualification Year toward Delta Medallion status.",
+          "icon": "crown.fill"
+        },
+        {
+          "name": "TakeOff 15",
+          "description": "15% discount when booking Delta-operated Award Travel with miles on delta.com or in the Fly Delta app (taxes and fees excluded).",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Hertz Five Star\u00ae Status",
+          "description": "Complimentary Hertz Five Star\u00ae status when you enroll and link your Hertz Gold+\u00ae account at delta.com/hertz.",
+          "icon": "car.fill"
+        },
+        {
+          "name": "Cell Phone Protection",
+          "description": "Up to $800 per claim (max 2 claims per 12 months, $50 deductible) for damage or theft when you pay your prior month's wireless bill with the card.",
+          "icon": "iphone"
         }
       ]
     },
@@ -1358,8 +1528,13 @@
         },
         {
           "name": "Sapphire Lounge by The Club",
-          "description": "Complimentary access to Chase Sapphire Lounges (e.g., LGA, BOS, JFK, AUS, SDF, PHL) for the cardmember and 2 guests.",
+          "description": "Complimentary access to Chase Sapphire Lounges (e.g., LGA, BOS, JFK, AUS, SDF, PHL) for the cardmember and 2 guests. Also includes access to select Air Canada Maple Leaf Lounges and Air Canada Caf\u00e9s with an eligible boarding pass.",
           "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "$250 Select Chase Travel Hotels Credit (Through Dec 31, 2026)",
+          "description": "Limited-time up to $250 statement credit on prepaid Chase Travel hotel stays of 2+ consecutive nights at IHG, Omni, Virgin Hotels, Montage, Pendry, Minor Hotels, and Pan Pacific through December 31, 2026.",
+          "icon": "bed.double.fill"
         },
         {
           "name": "Apple TV+ & Apple Music",
@@ -1405,6 +1580,21 @@
           "name": "Visa Infinite Concierge",
           "description": "24/7 personal concierge for travel, dining, and entertainment.",
           "icon": "phone.circle.fill"
+        },
+        {
+          "name": "Reserve Travel Designers",
+          "description": "Complimentary personalized trip itinerary planning service valued at up to $300 per trip.",
+          "icon": "gift.fill"
+        },
+        {
+          "name": "Baggage Delay Insurance",
+          "description": "Reimburses up to $100 per day for up to 5 days for essential purchases when baggage is delayed over 6 hours.",
+          "icon": "bag.fill"
+        },
+        {
+          "name": "Roadside Assistance",
+          "description": "Up to $50 per incident up to 4 times per year for emergency towing, jump-start, tire change, lockout, or fuel delivery.",
+          "icon": "car.fill"
         }
       ]
     },
@@ -2599,7 +2789,7 @@
             }
           ],
           "is_enrollment_required": false,
-          "notes": "Must book through Bilt Travel. 2-night minimum stay."
+          "notes": "Must book through Bilt Travel. 2-night minimum stay. Starting on 2027 card anniversaries, transitions to a $100 annual Bilt Cash credit unless opted out."
         }
       ],
       "perks": [
@@ -2666,7 +2856,7 @@
           "reset_rule": "calendar_year",
           "category": "other",
           "is_enrollment_required": false,
-          "notes": "Only $100 rolls over to next year. Monthly redemption caps apply at each partner (Lyft $10/mo, Walgreens $10/mo, dining $25/mo, etc.)."
+          "notes": "Bilt Cash expires at the end of the month, 12 months after it is earned (rolling 12-month expiration effective October 27, 2026; no calendar-year rollover cap). Monthly redemption caps apply at partners. Starting on 2027 card anniversaries, the $200 Bilt Cash and $400 Hotel Credit combine into a $600 annual Bilt Cash credit unless opted out."
         }
       ],
       "perks": [
@@ -2806,8 +2996,8 @@
           "icon": "shield.lefthalf.filled"
         },
         {
-          "name": "Preferred Rewards Boost",
-          "description": "Earn 25%\u201375% more rewards as a Bank of America Preferred Rewards member based on relationship tier.",
+          "name": "BofA Rewards Boost",
+          "description": "Earn 10%\u201375% more rewards as a BofA Rewards member (10% Member, 25% Preferred Plus at $30K+, 50% Preferred Honors at $100K+, 75% Premier at $1M+). Legacy Preferred Rewards cardholders retain prior boost rates until 3 months after their first program anniversary on or after Nov 1, 2026.",
           "icon": "gift.fill"
         },
         {
@@ -3209,6 +3399,11 @@
           "name": "Free Night at $15K Spend",
           "description": "Earn a Free Night Reward after spending $15,000 in a calendar year.",
           "icon": "gift.fill"
+        },
+        {
+          "name": "National Car Rental\u00ae Emerald Club Executive\u00ae Status",
+          "description": "Complimentary National Car Rental\u00ae Emerald Club Executive\u00ae status, including Executive Area Access (for full-size reservations and above) in the U.S. and Canada. Enrollment required.",
+          "icon": "car.fill"
         },
         {
           "name": "No Foreign Transaction Fees",
@@ -3923,17 +4118,28 @@
       "annual_fee": 150,
       "benefits": [
         {
-          "id": "amex_delta_gold_resy",
-          "name": "Resy Credit",
-          "description": "Up to $10 per month in statement credits at U.S. Resy restaurants. $120 total annually.",
+          "id": "amex_delta_gold_delta_stays",
+          "name": "Delta Stays Credit",
+          "description": "Up to $100 back per calendar year in statement credits on prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "value_amount": 100.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "hotel",
+          "is_enrollment_required": false
+        },
+        {
+          "id": "amex_delta_gold_rideshare",
+          "name": "Rideshare Credit",
+          "description": "After your first card renewal, earn up to $10 in statement credits each month ($120/year) on eligible U.S. rideshare purchases with select providers.",
           "value_amount": 120.0,
           "currency_symbol": "$",
           "reset_frequency": "monthly",
           "reset_rule": "calendar_month",
-          "category": "dining",
+          "category": "transport",
           "monthly_cap": 10.0,
           "is_enrollment_required": true,
-          "notes": "Add card to Resy profile to enroll."
+          "notes": "Added June 4, 2026. Available after first card renewal; enrollment required. Unused monthly credits do not roll over."
         },
         {
           "id": "amex_delta_gold_flight_credit",
@@ -3953,6 +4159,11 @@
           "name": "First & Second Checked Bag Free",
           "description": "First checked bag free on Delta flights, plus a free second checked bag on domestic Delta-operated flights, for the cardmember and up to 8 companions on the same reservation (as of June 4, 2026).",
           "icon": "bag.fill"
+        },
+        {
+          "name": "TakeOff 15",
+          "description": "15% discount when booking Delta-operated Award Travel with miles on delta.com or in the Fly Delta app (taxes and fees excluded).",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "Zone 5 Priority Boarding",
@@ -3994,16 +4205,28 @@
       "annual_fee": 150,
       "benefits": [
         {
-          "id": "amex_delta_gold_biz_resy",
-          "name": "Resy Credit",
-          "description": "Up to $10 per month in statement credits at U.S. Resy restaurants. $120 total annually.",
+          "id": "amex_delta_gold_biz_delta_stays",
+          "name": "Delta Stays Credit",
+          "description": "Up to $150 back per calendar year in statement credits on prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "value_amount": 150.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "hotel",
+          "is_enrollment_required": false
+        },
+        {
+          "id": "amex_delta_gold_biz_rideshare",
+          "name": "Rideshare Credit",
+          "description": "After your first card renewal, earn up to $10 in statement credits each month ($120/year) on eligible U.S. rideshare purchases with select providers.",
           "value_amount": 120.0,
           "currency_symbol": "$",
           "reset_frequency": "monthly",
           "reset_rule": "calendar_month",
-          "category": "dining",
+          "category": "transport",
           "monthly_cap": 10.0,
-          "is_enrollment_required": true
+          "is_enrollment_required": true,
+          "notes": "Added June 4, 2026. Available after first card renewal; enrollment required. Unused monthly credits do not roll over."
         },
         {
           "id": "amex_delta_gold_biz_flight_credit",
@@ -4023,6 +4246,11 @@
           "name": "First & Second Checked Bag Free",
           "description": "First checked bag free on Delta flights, plus a free second checked bag on domestic Delta-operated flights, for the cardmember and up to 8 companions on the same reservation (as of June 4, 2026).",
           "icon": "bag.fill"
+        },
+        {
+          "name": "TakeOff 15",
+          "description": "15% discount when booking Delta-operated Award Travel with miles on delta.com or in the Fly Delta app (taxes and fees excluded).",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "Zone 5 Priority Boarding",
@@ -4076,6 +4304,30 @@
           "is_enrollment_required": true
         },
         {
+          "id": "amex_delta_plat_biz_delta_stays",
+          "name": "Delta Stays Credit",
+          "description": "Up to $200 back per calendar year in statement credits on prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "value_amount": 200.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "hotel",
+          "is_enrollment_required": false
+        },
+        {
+          "id": "amex_delta_plat_biz_rideshare",
+          "name": "Rideshare Credit",
+          "description": "Up to $10 in statement credits each month ($120/year) on eligible U.S. rideshare purchases with select providers.",
+          "value_amount": 120.0,
+          "currency_symbol": "$",
+          "reset_frequency": "monthly",
+          "reset_rule": "calendar_month",
+          "category": "transport",
+          "monthly_cap": 10.0,
+          "is_enrollment_required": true,
+          "notes": "Enrollment required. Unused monthly credits do not roll over."
+        },
+        {
           "id": "amex_delta_plat_biz_global_entry",
           "name": "Global Entry / TSA PreCheck Credit",
           "description": "Up to $120 credit for Global Entry or TSA PreCheck application fees every 4 years.",
@@ -4090,14 +4342,14 @@
         {
           "id": "amex_delta_plat_biz_companion",
           "name": "Annual Companion Certificate",
-          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip ticket in Main Cabin within the U.S., Mexico, Caribbean, or Central America. Pay only taxes/fees ($80 domestic, $250 international max).",
+          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip Delta Main ticket within the U.S., Mexico, Caribbean, or Central America (or the eligible flight portion of a Delta Vacations\u00ae package). Pay only government-imposed taxes/fees ($22\u2013$250).",
           "value_amount": 1.0,
           "currency_symbol": "companion",
           "reset_frequency": "annual",
           "reset_rule": "card_anniversary",
           "category": "airline",
           "is_enrollment_required": false,
-          "notes": "Auto-issued to your SkyMiles account after card renewal. Each certificate expires 1 year from issuance."
+          "notes": "Auto-issued to your SkyMiles account after card renewal. Each certificate expires 1 year from issuance. Delta Vacations redemption added June 4, 2026."
         }
       ],
       "perks": [
@@ -4140,6 +4392,26 @@
           "name": "No Foreign Transaction Fees",
           "description": "No fees on purchases made outside the U.S.",
           "icon": "globe"
+        },
+        {
+          "name": "MQD Headstart",
+          "description": "Receive $2,500 Medallion\u00ae Qualification Dollars each Medallion Qualification Year toward Delta Medallion status.",
+          "icon": "crown.fill"
+        },
+        {
+          "name": "TakeOff 15",
+          "description": "15% discount when booking Delta-operated Award Travel with miles on delta.com or in the Fly Delta app (taxes and fees excluded).",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Hertz Five Star\u00ae Status",
+          "description": "Complimentary Hertz Five Star\u00ae status when you enroll and link your Hertz Gold+\u00ae account at delta.com/hertz.",
+          "icon": "car.fill"
+        },
+        {
+          "name": "Cell Phone Protection",
+          "description": "Up to $800 per claim (max 2 claims per 12 months, $50 deductible) for damage or theft when you pay your prior month's wireless bill with the card.",
+          "icon": "iphone"
         }
       ]
     },
@@ -4163,6 +4435,30 @@
           "is_enrollment_required": true
         },
         {
+          "id": "amex_delta_reserve_biz_delta_stays",
+          "name": "Delta Stays Credit",
+          "description": "Up to $250 back per calendar year in statement credits on prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "value_amount": 250.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "hotel",
+          "is_enrollment_required": false
+        },
+        {
+          "id": "amex_delta_reserve_biz_rideshare",
+          "name": "Rideshare Credit",
+          "description": "Up to $10 in statement credits each month ($120/year) on eligible U.S. rideshare purchases with select providers.",
+          "value_amount": 120.0,
+          "currency_symbol": "$",
+          "reset_frequency": "monthly",
+          "reset_rule": "calendar_month",
+          "category": "transport",
+          "monthly_cap": 10.0,
+          "is_enrollment_required": true,
+          "notes": "Enrollment required. Unused monthly credits do not roll over."
+        },
+        {
           "id": "amex_delta_reserve_biz_global_entry",
           "name": "Global Entry / TSA PreCheck Credit",
           "description": "Up to $120 credit for Global Entry or TSA PreCheck application fees every 4 years.",
@@ -4177,20 +4473,20 @@
         {
           "id": "amex_delta_reserve_biz_companion",
           "name": "Annual Companion Certificate",
-          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip ticket in First, Comfort+, or Main Cabin within the U.S., Mexico, Caribbean, or Central America. Pay only taxes/fees ($80 domestic, $250 international max).",
+          "description": "Receive 1 Companion Certificate each year after card renewal, good for one round-trip ticket in Delta First, Delta Comfort, or Delta Main within the U.S., Mexico, Caribbean, or Central America (or the eligible flight portion of a Delta Vacations\u00ae package). Pay only government-imposed taxes/fees ($22\u2013$250).",
           "value_amount": 1.0,
           "currency_symbol": "companion",
           "reset_frequency": "annual",
           "reset_rule": "card_anniversary",
           "category": "airline",
           "is_enrollment_required": false,
-          "notes": "Auto-issued to your SkyMiles account after card renewal. Each certificate expires 1 year from issuance."
+          "notes": "Auto-issued to your SkyMiles account after card renewal. Each certificate expires 1 year from issuance. Delta Vacations redemption added June 4, 2026."
         }
       ],
       "perks": [
         {
           "name": "Delta Sky Club Access",
-          "description": "Complimentary Delta Sky Club access for the cardmember when flying same-day on Delta. Guest access requires a fee or sufficient MQD.",
+          "description": "15 Delta Sky Club\u00ae visits per Medallion Year when flying Delta (unlimited access after spending $75,000 in calendar-year purchases), plus 4 One-Time Guest Passes each Medallion Year.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -4204,8 +4500,8 @@
           "icon": "bag.fill"
         },
         {
-          "name": "Priority Boarding",
-          "description": "Main Cabin 1 priority boarding on Delta-operated flights.",
+          "name": "Zone 5 Priority Boarding",
+          "description": "Zone 5 priority boarding on Delta-operated flights.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -4237,6 +4533,26 @@
           "name": "No Foreign Transaction Fees",
           "description": "No fees on purchases made outside the U.S.",
           "icon": "globe"
+        },
+        {
+          "name": "MQD Headstart",
+          "description": "Receive $2,500 Medallion\u00ae Qualification Dollars each Medallion Qualification Year toward Delta Medallion status.",
+          "icon": "crown.fill"
+        },
+        {
+          "name": "TakeOff 15",
+          "description": "15% discount when booking Delta-operated Award Travel with miles on delta.com or in the Fly Delta app (taxes and fees excluded).",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Hertz President's Circle\u00ae Status",
+          "description": "Complimentary Hertz President's Circle\u00ae status when you enroll and link your Hertz Gold+\u00ae account at delta.com/hertz.",
+          "icon": "car.fill"
+        },
+        {
+          "name": "Cell Phone Protection",
+          "description": "Up to $800 per claim (max 2 claims per 12 months, $50 deductible) for damage or theft when you pay your prior month's wireless bill with the card.",
+          "icon": "iphone"
         }
       ]
     },
@@ -6101,7 +6417,19 @@
           "reset_rule": "card_anniversary",
           "category": "airline",
           "is_enrollment_required": false,
-          "notes": "Conditional on $20K cardmember-year spend. Discount expires 12 months after issuance."
+          "notes": "Conditional on $20K cardmember-year spend. Discount expires 12 months after issuance. Note: starting January 24, 2027, AF rises from $99 to $150, flight discount increases to $150, and new benefits (Walmart+, $100 annual inflight credit, $120 Global Entry/TSA PreCheck credit) take effect."
+        },
+        {
+          "id": "citi_aa_plat_turo",
+          "name": "Turo Car Rental Credit",
+          "description": "Up to $30 in statement credits for each eligible completed Turo trip, up to $180 per calendar year.",
+          "value_amount": 180.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "transport",
+          "is_enrollment_required": true,
+          "notes": "Link your card to your Turo account at turo.com/AAdvantagePlatinum and pay for the trip with the card."
         }
       ],
       "perks": [
@@ -6117,7 +6445,7 @@
         },
         {
           "name": "25% Back on In-flight Purchases",
-          "description": "25% statement credit on eligible American Airlines in-flight food and beverage purchases.",
+          "description": "25% statement credit on eligible American Airlines in-flight food and beverage purchases (scheduled to be replaced by up to $100 annual inflight statement credit starting Jan 24, 2027).",
           "icon": "airplane.circle.fill"
         },
         {
@@ -6161,6 +6489,18 @@
           "is_enrollment_required": true
         },
         {
+          "id": "citi_aa_globe_turo",
+          "name": "Turo Car Rental Credit",
+          "description": "Up to $30 in statement credits for each eligible completed Turo trip, up to $240 per calendar year.",
+          "value_amount": 240.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "transport",
+          "is_enrollment_required": true,
+          "notes": "Link your card to your Turo account at Turo.com/Globe and pay for the trip with the card."
+        },
+        {
           "id": "citi_aa_globe_inflight",
           "name": "In-flight Purchase Credit",
           "description": "Up to $100 in statement credits each calendar year on American Airlines in-flight purchases.",
@@ -6181,7 +6521,7 @@
           "reset_rule": "card_anniversary",
           "category": "airline",
           "is_enrollment_required": false,
-          "notes": "Each pass is valid for one same-day Admirals Club visit."
+          "notes": "Each pass is valid for 24 hours at participating Admirals Club lounges."
         },
         {
           "id": "citi_aa_globe_companion",
@@ -6205,6 +6545,11 @@
         {
           "name": "Group 5 Boarding",
           "description": "Group 5 boarding on American Airlines flights.",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Flight Streak\u2122 Bonus",
+          "description": "Earn a 5,000 Loyalty Point bonus after every 4 qualifying American Airlines flights (up to 15,000 additional Loyalty Points each status qualification year).",
           "icon": "airplane.circle.fill"
         },
         {
@@ -6254,7 +6599,7 @@
         },
         {
           "name": "25% Back on In-flight Purchases",
-          "description": "25% statement credit on eligible American Airlines in-flight food and beverage.",
+          "description": "25% statement credit on eligible American Airlines in-flight food and beverage (scheduled to transition to up to $100 annual inflight credit, $120 Global Entry/TSA PreCheck credit, and $150 AF starting Jan 24, 2027).",
           "icon": "airplane.circle.fill"
         },
         {
@@ -6352,13 +6697,25 @@
         {
           "id": "citi_strata_elite_blacklane",
           "name": "Blacklane Chauffeur Credit",
-          "description": "Up to $200 in statement credits each calendar year when booking with Blacklane premium global chauffeur service.",
+          "description": "Up to $200 in statement credits each calendar year when booking with Blacklane, split into up to $100 Jan\u2013Jun and up to $100 Jul\u2013Dec.",
           "value_amount": 200.0,
           "currency_symbol": "$",
-          "reset_frequency": "annual",
+          "reset_frequency": "semi_annual",
           "reset_rule": "calendar_year",
           "category": "transport",
-          "is_enrollment_required": false
+          "is_enrollment_required": false,
+          "sub_periods": [
+            {
+              "label": "H1 (Jan-Jun)",
+              "value": 100,
+              "end_date": "06-30"
+            },
+            {
+              "label": "H2 (Jul-Dec)",
+              "value": 100,
+              "end_date": "12-31"
+            }
+          ]
         },
         {
           "id": "citi_strata_elite_admirals_passes",
@@ -6387,7 +6744,7 @@
       "perks": [
         {
           "name": "Priority Pass Select",
-          "description": "Complimentary Priority Pass Select for the cardmember plus 2 guests at 1,700+ lounges worldwide. Enrollment required.",
+          "description": "Complimentary Priority Pass Select for the cardmember plus 2 guests at 1,500+ lounges worldwide. Enrollment required.",
           "icon": "airplane.circle.fill"
         },
         {
@@ -7433,8 +7790,8 @@
           "icon": "gift.fill"
         },
         {
-          "name": "Preferred Rewards Boost",
-          "description": "Earn 25%\u201375% more rewards as a Bank of America Preferred Rewards member based on relationship tier (Gold / Platinum / Platinum Honors).",
+          "name": "BofA Rewards Boost",
+          "description": "Earn 10%\u201375% more rewards as a BofA Rewards member (10% Member, 25% Preferred Plus at $30K+, 50% Preferred Honors at $100K+, 75% Premier at $1M+). Legacy Preferred Rewards cardholders retain prior boost rates until 3 months after their first program anniversary on or after Nov 1, 2026.",
           "icon": "gift.fill"
         },
         {
@@ -7606,8 +7963,8 @@
           "icon": "creditcard"
         },
         {
-          "name": "Preferred Rewards Boost",
-          "description": "Earn 25%\u201375% more rewards as a Bank of America Preferred Rewards member based on relationship tier (Gold / Platinum / Platinum Honors).",
+          "name": "BofA Rewards Boost",
+          "description": "Earn 10%\u201375% more rewards as a BofA Rewards member (10% Member, 25% Preferred Plus at $30K+, 50% Preferred Honors at $100K+, 75% Premier at $1M+). Legacy Preferred Rewards cardholders retain prior boost rates until 3 months after their first program anniversary on or after Nov 1, 2026.",
           "icon": "gift.fill"
         },
         {
@@ -7666,8 +8023,8 @@
           "icon": "creditcard"
         },
         {
-          "name": "Preferred Rewards Boost",
-          "description": "Earn 25%\u201375% more rewards as a Bank of America Preferred Rewards member based on relationship tier (Gold / Platinum / Platinum Honors).",
+          "name": "BofA Rewards Boost",
+          "description": "Earn 10%\u201375% more rewards as a BofA Rewards member (10% Member, 25% Preferred Plus at $30K+, 50% Preferred Honors at $100K+, 75% Premier at $1M+). Legacy Preferred Rewards cardholders retain prior boost rates until 3 months after their first program anniversary on or after Nov 1, 2026.",
           "icon": "gift.fill"
         },
         {
@@ -7721,8 +8078,8 @@
           "icon": "creditcard"
         },
         {
-          "name": "Preferred Rewards Boost",
-          "description": "Earn 25%\u201375% more rewards as a Bank of America Preferred Rewards member based on relationship tier (Gold / Platinum / Platinum Honors).",
+          "name": "BofA Rewards Boost",
+          "description": "Earn 10%\u201375% more rewards as a BofA Rewards member (10% Member, 25% Preferred Plus at $30K+, 50% Preferred Honors at $100K+, 75% Premier at $1M+). Legacy Preferred Rewards cardholders retain prior boost rates until 3 months after their first program anniversary on or after Nov 1, 2026.",
           "icon": "gift.fill"
         },
         {
@@ -7796,8 +8153,8 @@
           "icon": "creditcard"
         },
         {
-          "name": "Preferred Rewards Boost",
-          "description": "Earn 25%\u201375% more rewards as a Bank of America Preferred Rewards member based on relationship tier (Gold / Platinum / Platinum Honors).",
+          "name": "BofA Rewards Boost",
+          "description": "Earn 10%\u201375% more rewards as a BofA Rewards member (10% Member, 25% Preferred Plus at $30K+, 50% Preferred Honors at $100K+, 75% Premier at $1M+). Legacy Preferred Rewards cardholders retain prior boost rates until 3 months after their first program anniversary on or after Nov 1, 2026.",
           "icon": "gift.fill"
         },
         {
@@ -9232,6 +9589,11 @@
       "annual_fee": 95,
       "benefits": [],
       "perks": [
+        {
+          "name": "Closed to New Applicants",
+          "description": "U.S. Bank discontinued the Business Leverage card to new applicants in October 2026 (replaced by Business Essentials cards). Existing cardholders retain their accounts and benefits.",
+          "icon": "creditcard"
+        },
         {
           "name": "2x on Top Two Spend Categories",
           "description": "Earn 2x points automatically on your top 2 spend categories each month.",
@@ -12046,8 +12408,8 @@
         {
           "id": "chase_ritz_global_entry",
           "name": "Global Entry / TSA PreCheck Credit",
-          "description": "Up to $100 credit for Global Entry or TSA PreCheck application fees every 4 years.",
-          "value_amount": 100.0,
+          "description": "Up to $120 statement credit for Global Entry application fees every 4 years (includes TSA PreCheck).",
+          "value_amount": 120.0,
           "currency_symbol": "$",
           "reset_frequency": "quadrennial",
           "reset_rule": "transaction_date",
@@ -12070,6 +12432,16 @@
         {
           "name": "15 Elite Night Credits",
           "description": "15 Elite Night Credits each calendar year toward the next level of Marriott Bonvoy Elite status.",
+          "icon": "gift.fill"
+        },
+        {
+          "name": "Path to Platinum Elite Status",
+          "description": "Earn Marriott Bonvoy Platinum Elite status when you spend $75,000 on eligible purchases each calendar year.",
+          "icon": "crown.fill"
+        },
+        {
+          "name": "$100 Ritz-Carlton / St. Regis Hotel Credit",
+          "description": "Complimentary $100 credit for qualifying dining, spa, or hotel recreational activities on paid stays of 2+ nights at The Ritz-Carlton\u00ae or St. Regis\u00ae.",
           "icon": "gift.fill"
         },
         {
