@@ -1,5 +1,5 @@
 {
-  "version": "2026.25",
+  "version": "2027.01",
   "cards": [
     {
       "id": "amex_platinum_personal",
@@ -30,7 +30,7 @@
             }
           ],
           "is_enrollment_required": false,
-          "notes": "Requires prepaid booking through Amex Travel. The Hotel Collection requires a 2-night minimum stay (starting January 1, 2027, Fine Hotels + Resorts bookings also require a 2-night minimum stay for this credit). Updated September 2025."
+          "notes": "Requires prepaid booking through Amex Travel. Effective January 1, 2027, both Fine Hotels + Resorts and The Hotel Collection bookings require a minimum 2-night stay to qualify for this credit. Updated September 2025."
         },
         {
           "id": "amex_plat_airline_fee",
@@ -581,7 +581,7 @@
             }
           ],
           "is_enrollment_required": false,
-          "notes": "The Hotel Collection requires a 2-night minimum stay (starting January 1, 2027, Fine Hotels + Resorts bookings also require a 2-night minimum stay for this credit). Effective Sept 18, 2025."
+          "notes": "Requires prepaid booking through Amex Travel. Effective January 1, 2027, both Fine Hotels + Resorts and The Hotel Collection bookings require a minimum 2-night stay to qualify for this credit. Effective Sept 18, 2025."
         },
         {
           "id": "amex_biz_plat_hilton",
@@ -610,14 +610,14 @@
         {
           "id": "amex_biz_plat_chatgpt",
           "name": "ChatGPT Business Credit",
-          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of ChatGPT Business subscriptions made directly with OpenAI.",
+          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of 2 or more ChatGPT Business seats made in a single transaction directly with OpenAI.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "annual",
           "reset_rule": "calendar_year",
           "category": "other",
           "is_enrollment_required": true,
-          "notes": "Added in 2026. Requires enrollment and U.S. ChatGPT Business billing directly with OpenAI (supports 1-seat $25/month or $240/year plans)."
+          "notes": "Added in 2026. Requires enrollment and U.S. purchase of 2 or more ChatGPT Business seats in a single transaction directly with OpenAI."
         },
         {
           "id": "amex_biz_plat_indeed",
@@ -641,7 +641,7 @@
           "category": "other",
           "monthly_cap": 10.0,
           "is_enrollment_required": true,
-          "notes": "Direct purchases with U.S. wireless provider."
+          "notes": "Direct purchases with U.S. wireless provider. Effective February 17, 2027, restricted to select U.S. wireless providers (AT&T, Verizon, T-Mobile, Frontier, Comcast, Charter, Spectrum Mobile, UScellular, Optimum, Ultra Mobile, Mint Mobile)."
         },
         {
           "id": "amex_biz_plat_clear",
@@ -795,14 +795,14 @@
         {
           "id": "amex_biz_gold_chatgpt",
           "name": "ChatGPT Business Credit",
-          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of ChatGPT Business subscriptions made directly with OpenAI.",
+          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of 2 or more ChatGPT Business seats made in a single transaction directly with OpenAI.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "annual",
           "reset_rule": "calendar_year",
           "category": "other",
           "is_enrollment_required": true,
-          "notes": "Added in 2026. Requires enrollment and U.S. ChatGPT Business billing directly with OpenAI (supports 1-seat $25/month or $240/year plans)."
+          "notes": "Added in 2026. Requires enrollment and U.S. purchase of 2 or more ChatGPT Business seats in a single transaction directly with OpenAI."
         }
       ],
       "perks": [
@@ -899,8 +899,8 @@
         {
           "id": "amex_hilton_aspire_global_entry",
           "name": "Global Entry / TSA PreCheck Credit",
-          "description": "Up to $100 credit for Global Entry or TSA PreCheck application fees every 4 years.",
-          "value_amount": 100.0,
+          "description": "Up to $120 statement credit for Global Entry (or up to $85 for TSA PreCheck) application fees every 4 years.",
+          "value_amount": 120.0,
           "currency_symbol": "$",
           "reset_frequency": "quadrennial",
           "reset_rule": "transaction_date",
@@ -1387,26 +1387,14 @@
         {
           "id": "csr_the_edit_credit",
           "name": "The Edit by Chase Travel Credit",
-          "description": "$500 annual credit for hotel bookings through The Edit. Split into two $250 credits (Jan-Jun, Jul-Dec).",
+          "description": "Up to $250 per prepaid booking (2+ nights) with The Edit by Chase Travel, up to $500 per calendar year.",
           "value_amount": 500.0,
           "currency_symbol": "$",
-          "reset_frequency": "semi_annual",
+          "reset_frequency": "annual",
           "reset_rule": "calendar_year",
           "category": "hotel",
-          "sub_periods": [
-            {
-              "label": "H1 (Jan-Jun)",
-              "value": 250,
-              "end_date": "06-30"
-            },
-            {
-              "label": "H2 (Jul-Dec)",
-              "value": 250,
-              "end_date": "12-31"
-            }
-          ],
           "is_enrollment_required": false,
-          "notes": "Requires prepaid booking of 2+ nights."
+          "notes": "Requires prepaid \"Pay Now\" booking of 2+ consecutive nights through The Edit by Chase Travel (effective January 1, 2027, includes curated vacation homes in addition to hotels and resorts). No points earned on credited portion."
         },
         {
           "id": "csr_stubhub",
@@ -1457,16 +1445,16 @@
         },
         {
           "id": "csr_doordash_restaurant",
-          "name": "DoorDash Restaurant Credit",
-          "description": "$5 monthly promo at checkout on one qualifying restaurant order on DoorDash. Requires active DashPass.",
-          "value_amount": 60.0,
+          "name": "DoorDash Monthly Order Credit",
+          "description": "$15 monthly promo at checkout on one qualifying order on DoorDash (restaurants or other eligible merchants). Requires active DashPass.",
+          "value_amount": 180.0,
           "currency_symbol": "$",
           "reset_frequency": "monthly",
           "reset_rule": "calendar_month",
           "category": "dining",
-          "monthly_cap": 5.0,
+          "monthly_cap": 15.0,
           "is_enrollment_required": true,
-          "notes": "Must activate DashPass and use Chase Sapphire Reserve as payment method on DoorDash. Does not roll over. Available through 12/31/2027."
+          "notes": "Must activate DashPass and use Chase Sapphire Reserve as payment method on DoorDash. Does not roll over. Available through 12/31/2029."
         },
         {
           "id": "csr_doordash_nonrestaurant",
@@ -1479,7 +1467,7 @@
           "category": "shopping",
           "monthly_cap": 20.0,
           "is_enrollment_required": true,
-          "notes": "2 separate $10 promos per month on non-restaurant orders. Must activate DashPass and pay with Chase Sapphire Reserve. Does not roll over. Available through 12/31/2027."
+          "notes": "2 separate $10 promos per month on non-restaurant orders. Must activate DashPass and pay with Chase Sapphire Reserve. Does not roll over. Available through 12/31/2029."
         },
         {
           "id": "csr_lyft",
@@ -1532,13 +1520,8 @@
           "icon": "airplane.circle.fill"
         },
         {
-          "name": "$250 Select Chase Travel Hotels Credit (Through Dec 31, 2026)",
-          "description": "Limited-time up to $250 statement credit on prepaid Chase Travel hotel stays of 2+ consecutive nights at IHG, Omni, Virgin Hotels, Montage, Pendry, Minor Hotels, and Pan Pacific through December 31, 2026.",
-          "icon": "bed.double.fill"
-        },
-        {
-          "name": "Apple TV+ & Apple Music",
-          "description": "Complimentary subscriptions to Apple TV+ and Apple Music through 6/22/2027 (up to ~$288 in annual value). Enrollment required.",
+          "name": "Apple TV & Apple Music",
+          "description": "Complimentary subscriptions to Apple TV and Apple Music for a minimum of 1 year when activated by 6/22/2027 ($324 annual value). Enrollment required.",
           "icon": "music.note"
         },
         {
@@ -1628,7 +1611,7 @@
           "category": "shopping",
           "monthly_cap": 10.0,
           "is_enrollment_required": true,
-          "notes": "Activate DashPass by 12/31/27. Does not roll over."
+          "notes": "Activate DashPass by 12/31/2029. Does not roll over."
         },
         {
           "id": "csp_global_entry",
@@ -1688,11 +1671,6 @@
           "name": "No Foreign Transaction Fees",
           "description": "No fees on purchases made outside the U.S.",
           "icon": "globe"
-        },
-        {
-          "name": "Apple TV Subscription",
-          "description": "Complimentary Apple TV subscription for one year when activated by December 31, 2026.",
-          "icon": "tv"
         },
         {
           "name": "Emergency Evacuation & Transportation",
@@ -2241,7 +2219,7 @@
         {
           "id": "chase_freedom_flex_quarterly",
           "name": "Quarterly Bonus Category Activation",
-          "description": "Q4 2026 (Oct\u2013Dec): Grocery stores (excluding Walmart and Target), dining, and donations to the American Red Cross. Earn 5% on up to $1,500 combined ($75 max bonus this quarter). Activate by December 14, 2026.",
+          "description": "Q1 2027 (Jan\u2013Mar): Grocery Stores (excluding Walmart and Target) and Top Streaming Services. Earn 5% on up to $1,500 combined ($75 max bonus this quarter). Activate by March 14, 2027.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "quarterly",
@@ -2259,8 +2237,13 @@
         },
         {
           "name": "DoorDash DashPass",
-          "description": "Complimentary DashPass benefits including $0 delivery fees on eligible orders. Enrollment required.",
+          "description": "Complimentary 6 months of DoorDash DashPass when activated by Dec 31, 2029, plus $10 off quarterly on non-restaurant DoorDash orders while enrolled in DashPass.",
           "icon": "gift.fill"
+        },
+        {
+          "name": "Lyft Rewards",
+          "description": "2% total cash back on qualifying Lyft rides through Sep 30, 2027.",
+          "icon": "car.fill"
         },
         {
           "name": "Trip Cancellation & Interruption Insurance",
@@ -2294,7 +2277,7 @@
         {
           "id": "chase_freedom_classic_quarterly",
           "name": "Quarterly Bonus Category Activation",
-          "description": "Q4 2026 (Oct\u2013Dec): Grocery stores (excluding Walmart and Target), dining, and donations to the American Red Cross. Earn 5% on up to $1,500 combined ($75 max bonus this quarter). Activate by December 14, 2026.",
+          "description": "Q1 2027 (Jan\u2013Mar): Grocery Stores (excluding Walmart and Target) and Top Streaming Services. Earn 5% on up to $1,500 combined ($75 max bonus this quarter). Activate by March 14, 2027.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "quarterly",
@@ -2381,7 +2364,7 @@
         },
         {
           "name": "Priority Pass Select",
-          "description": "Complimentary Priority Pass with unlimited visits to 1,300+ lounges for the primary cardmember. Guests $35 each.",
+          "description": "Complimentary Priority Pass with unlimited visits to 1,300+ lounges for the primary cardmember. Guests $35 each ($38 per guest starting January 6, 2027).",
           "icon": "airplane.circle.fill"
         },
         {
@@ -2567,6 +2550,30 @@
           "notes": "Added Aug 23, 2026. Requires an eligible AA Vacations package (generally 2+ travel components) or experience paid with the card. Credit posts within 8-10 weeks."
         },
         {
+          "id": "citi_aa_exec_inkind",
+          "name": "inKind Dining Credit",
+          "description": "Up to $200 per calendar year in dining credits with inKind ($100 Jan\u2013Jun and $100 Jul\u2013Dec) at participating restaurants.",
+          "value_amount": 200.0,
+          "currency_symbol": "$",
+          "reset_frequency": "semi_annual",
+          "reset_rule": "calendar_year",
+          "category": "dining",
+          "sub_periods": [
+            {
+              "label": "H1 (Jan-Jun)",
+              "value": 100,
+              "end_date": "06-30"
+            },
+            {
+              "label": "H2 (Jul-Dec)",
+              "value": 100,
+              "end_date": "12-31"
+            }
+          ],
+          "is_enrollment_required": true,
+          "notes": "Add your card in the inKind app wallet and apply the Dining Credit when paying at participating restaurants. Does not cover tips or taxes."
+        },
+        {
           "id": "citi_aa_exec_grubhub",
           "name": "Grubhub Credit",
           "description": "$10 monthly statement credit on eligible Grubhub/Seamless purchases.",
@@ -2582,15 +2589,15 @@
         {
           "id": "citi_aa_exec_lyft",
           "name": "Lyft Credit",
-          "description": "$10 Lyft credit after completing 3 rides in a calendar month.",
-          "value_amount": 120.0,
+          "description": "$15 Lyft credit each calendar month after taking 3 eligible rides (up to $180/year).",
+          "value_amount": 180.0,
           "currency_symbol": "$",
           "reset_frequency": "monthly",
           "reset_rule": "calendar_month",
           "category": "transport",
-          "monthly_cap": 10.0,
+          "monthly_cap": 15.0,
           "is_enrollment_required": false,
-          "notes": "Must complete 3 rides first to earn the $10 credit. This is a Lyft account credit, not a statement credit."
+          "notes": "Must take 3 eligible rides in a calendar month to earn the $15 Lyft account credit. Starting February 1, 2027, Wait & Save rides are not eligible."
         },
         {
           "id": "citi_aa_exec_car_rental",
@@ -2603,6 +2610,17 @@
           "category": "transport",
           "is_enrollment_required": false,
           "notes": "Must book directly on avis.com or budget.com. Credit posts within 8-10 weeks."
+        },
+        {
+          "id": "citi_aa_exec_inflight",
+          "name": "Inflight & Admirals Club Credit",
+          "description": "Up to $100 in statement credits each calendar year on eligible American Airlines inflight and Admirals Club purchases.",
+          "value_amount": 100.0,
+          "currency_symbol": "$",
+          "reset_frequency": "annual",
+          "reset_rule": "calendar_year",
+          "category": "airline",
+          "is_enrollment_required": false
         },
         {
           "id": "citi_aa_exec_global_entry",
@@ -2622,6 +2640,11 @@
           "name": "Admirals Club Membership",
           "description": "Full Admirals Club access at nearly 100 lounges worldwide for the cardmember plus immediate family or up to 2 guests.",
           "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Omni Champion Status & Free Night Award",
+          "description": "Complimentary Omni Hotels & Resorts Champion Status (enrollment required), plus earn 1 Omni Free Night Award per calendar year after completing a qualifying 2+ night stay booked directly at omnihotels.com.",
+          "icon": "crown.fill"
         },
         {
           "name": "Companion Certificate at $30K Spend",
@@ -2694,14 +2717,14 @@
       ],
       "perks": [
         {
+          "name": "Closed to New Applicants",
+          "description": "U.S. Bank closed the Altitude Reserve card to new applicants in 2024. Existing cardholders retain their accounts and benefits.",
+          "icon": "creditcard"
+        },
+        {
           "name": "Priority Pass Select",
           "description": "Complimentary Priority Pass with up to 8 free lounge visits per year. After 8, $32 per visit.",
           "icon": "airplane.circle.fill"
-        },
-        {
-          "name": "Apple TV+ & Apple Music",
-          "description": "Complimentary subscriptions to Apple TV+ and Apple Music. Enrollment required.",
-          "icon": "tv"
         },
         {
           "name": "Trip Cancellation & Interruption",
@@ -5306,15 +5329,14 @@
         {
           "id": "chase_freedom_unlimited_doordash",
           "name": "DoorDash Non-Restaurant Credit",
-          "description": "Up to $10 per month in DoorDash credits for non-restaurant orders (grocery, retail, convenience). Through Dec 31, 2027.",
-          "value_amount": 120.0,
+          "description": "Up to $10 per calendar quarter off one qualifying DoorDash non-restaurant order (grocery, retail, convenience) while enrolled in DashPass.",
+          "value_amount": 40.0,
           "currency_symbol": "$",
-          "reset_frequency": "monthly",
-          "reset_rule": "calendar_month",
+          "reset_frequency": "quarterly",
+          "reset_rule": "calendar_year",
           "category": "shopping",
-          "monthly_cap": 10.0,
           "is_enrollment_required": true,
-          "notes": "Requires DashPass enrollment. Each monthly credit expires at month-end."
+          "notes": "Requires active DashPass membership (6 months complimentary when activated by Dec 31, 2029). Unused quarterly credit does not roll over."
         }
       ],
       "perks": [
@@ -5330,12 +5352,12 @@
         },
         {
           "name": "Complimentary DashPass",
-          "description": "Complimentary DashPass membership through Dec 31, 2027 (activation required).",
+          "description": "Complimentary 6 months of DoorDash DashPass when activated by Dec 31, 2029 (auto-renews at standard monthly rate unless canceled).",
           "icon": "gift.fill"
         },
         {
           "name": "Lyft Rewards",
-          "description": "5% cash back on Lyft rides through March 31, 2027.",
+          "description": "2% total cash back on qualifying Lyft rides through Sep 30, 2027.",
           "icon": "car.fill"
         },
         {
@@ -5501,7 +5523,21 @@
       "issuer": "Chase",
       "image_asset_name": "card_chase_ink_preferred",
       "annual_fee": 95,
-      "benefits": [],
+      "benefits": [
+        {
+          "id": "chase_ink_pref_doordash",
+          "name": "DoorDash Non-Restaurant Credit",
+          "description": "Up to $10 per month off one qualifying DoorDash non-restaurant order (grocery, retail) while enrolled in DashPass.",
+          "value_amount": 120.0,
+          "currency_symbol": "$",
+          "reset_frequency": "monthly",
+          "reset_rule": "calendar_month",
+          "category": "shopping",
+          "monthly_cap": 10.0,
+          "is_enrollment_required": true,
+          "notes": "Includes complimentary DashPass for at least 1 year when activated by Dec 31, 2027. Monthly discount does not roll over."
+        }
+      ],
       "perks": [
         {
           "name": "3x on Travel and Select Business Categories",
@@ -5509,9 +5545,19 @@
           "icon": "gift.fill"
         },
         {
-          "name": "25% Boost in Chase Travel",
-          "description": "Points are worth 25% more when redeemed for travel through Chase Travel\u2120.",
+          "name": "Points Boost in Chase Travel",
+          "description": "Points are worth 1 cent each in Chase Travel by default, or up to 1.5x (1.5 cents/point) on select Points Boost offers.",
           "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Complimentary DashPass",
+          "description": "Complimentary DoorDash DashPass membership for at least 1 year when activated by Dec 31, 2027.",
+          "icon": "gift.fill"
+        },
+        {
+          "name": "Lyft Rewards",
+          "description": "5x total points on qualifying Lyft rides through Sep 30, 2027.",
+          "icon": "car.fill"
         },
         {
           "name": "Cell Phone Protection",
@@ -5836,37 +5882,22 @@
       "issuer": "Chase",
       "image_asset_name": "card_chase_southwest_priority",
       "annual_fee": 229,
-      "benefits": [
-        {
-          "id": "chase_southwest_priority_travel_credit",
-          "name": "Annual Southwest Travel Credit",
-          "description": "$75 Southwest travel credit each card anniversary year, applied automatically against Southwest purchases.",
-          "value_amount": 75.0,
-          "currency_symbol": "$",
-          "reset_frequency": "annual",
-          "reset_rule": "card_anniversary",
-          "category": "airline",
-          "is_enrollment_required": false,
-          "notes": "Automatically applied to qualifying Southwest purchases throughout the cardmember year."
-        },
-        {
-          "id": "chase_southwest_priority_upgraded_boardings",
-          "name": "Upgraded Boarding Reimbursements",
-          "description": "Reimbursement for up to 4 upgraded boardings per anniversary year on Southwest flights (A1-A15 boarding).",
-          "value_amount": 4.0,
-          "currency_symbol": "boarding",
-          "reset_frequency": "annual",
-          "reset_rule": "card_anniversary",
-          "category": "airline",
-          "is_enrollment_required": false,
-          "notes": "Pay for the upgraded boarding at the gate; statement credit posts after the flight. Limit 4 per year."
-        }
-      ],
+      "benefits": [],
       "perks": [
         {
-          "name": "First & Second Checked Bag Free",
-          "description": "First two checked bags free on Southwest flights for the cardmember.",
+          "name": "First Checked Bag Free",
+          "description": "First checked bag free on Southwest flights for the cardmember and up to 8 companions on the same reservation.",
           "icon": "bag.fill"
+        },
+        {
+          "name": "Preferred Seat Selection",
+          "description": "Select a Preferred seat at booking at no additional charge, when available.",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Extra Legroom Seat Upgrades",
+          "description": "Unlimited complimentary upgrades to an Extra Legroom seat within 48 hours prior to departure, when available.",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "7,500 Anniversary Points",
@@ -5884,13 +5915,8 @@
           "icon": "airplane.circle.fill"
         },
         {
-          "name": "10K Companion Pass Boost",
-          "description": "Earn 10,000 Companion Pass qualifying points each calendar year.",
-          "icon": "person.2.fill"
-        },
-        {
-          "name": "A-List Status Boost",
-          "description": "Earn 2,500 tier-qualifying points (TQPs) per $5,000 spent toward A-List status.",
+          "name": "Tier Qualifying Points (TQPs)",
+          "description": "Starting January 1, 2027, earn 1 Tier Qualifying Point (TQP) per $1 spent on purchases; in 2027, receive a one-time 10,000 TQP boost once you reach 130,000 TQPs.",
           "icon": "crown.fill"
         },
         {
@@ -5919,9 +5945,14 @@
       "benefits": [],
       "perks": [
         {
-          "name": "First & Second Checked Bag Free",
-          "description": "First two checked bags free on Southwest flights for the cardmember.",
+          "name": "First Checked Bag Free",
+          "description": "First checked bag free on Southwest flights for the cardmember and up to 8 companions on the same reservation.",
           "icon": "bag.fill"
+        },
+        {
+          "name": "Preferred Seat Selection (48 Hours)",
+          "description": "Select a Preferred seat within 48 hours prior to departure at no additional charge, when available.",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "6,000 Anniversary Points",
@@ -5944,9 +5975,9 @@
           "icon": "airplane.circle.fill"
         },
         {
-          "name": "10K Companion Pass Boost",
-          "description": "Earn 10,000 Companion Pass qualifying points each calendar year.",
-          "icon": "person.2.fill"
+          "name": "Tier Qualifying Points (TQPs)",
+          "description": "Starting January 1, 2027, earn 1 Tier Qualifying Point (TQP) per $1 spent on purchases; in 2027, receive a one-time 10,000 TQP boost once you reach 130,000 TQPs.",
+          "icon": "crown.fill"
         },
         {
           "name": "Trip Cancellation & Interruption",
@@ -5974,13 +6005,23 @@
       "benefits": [],
       "perks": [
         {
-          "name": "First & Second Checked Bag Free",
-          "description": "First two checked bags free on Southwest flights for the cardmember.",
+          "name": "First Checked Bag Free",
+          "description": "First checked bag free on Southwest flights for the cardmember and up to 8 companions on the same reservation.",
           "icon": "bag.fill"
+        },
+        {
+          "name": "Standard Seat Selection (48 Hours)",
+          "description": "Select a Standard seat within 48 hours prior to departure at no additional charge, when available.",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "3,000 Anniversary Points",
           "description": "3,000 Rapid Rewards points each card anniversary, deposited to your Rapid Rewards account.",
+          "icon": "gift.fill"
+        },
+        {
+          "name": "Annual 10% Flight Discount",
+          "description": "10% off promo code each card anniversary on a future Southwest flight booking (excludes Basic fare).",
           "icon": "gift.fill"
         },
         {
@@ -5994,9 +6035,9 @@
           "icon": "airplane.circle.fill"
         },
         {
-          "name": "10K Companion Pass Boost",
-          "description": "Earn 10,000 Companion Pass qualifying points each calendar year.",
-          "icon": "person.2.fill"
+          "name": "Tier Qualifying Points (TQPs)",
+          "description": "Starting January 1, 2027, earn 1 Tier Qualifying Point (TQP) per $1 spent on purchases; in 2027, receive a one-time 10,000 TQP boost once you reach 130,000 TQPs.",
+          "icon": "crown.fill"
         },
         {
           "name": "Trip Cancellation & Interruption",
@@ -6007,6 +6048,11 @@
           "name": "Lost Luggage Reimbursement",
           "description": "Up to $3,000 per passenger for lost checked or carry-on bags.",
           "icon": "bag.fill"
+        },
+        {
+          "name": "No Foreign Transaction Fees",
+          "description": "No fees on purchases made outside the U.S.",
+          "icon": "globe"
         }
       ]
     },
@@ -6018,28 +6064,43 @@
       "annual_fee": 299,
       "benefits": [
         {
-          "id": "chase_sw_perf_biz_inflight_credit",
-          "name": "In-flight Wi-Fi Credit",
-          "description": "Up to 4 Wi-Fi credits per anniversary year for in-flight Wi-Fi on Southwest flights.",
-          "value_amount": 4.0,
-          "currency_symbol": "voucher",
-          "reset_frequency": "annual",
-          "reset_rule": "card_anniversary",
-          "category": "airline",
+          "id": "chase_sw_perf_biz_global_entry",
+          "name": "Global Entry / TSA PreCheck / NEXUS Credit",
+          "description": "Up to $120 statement credit for Global Entry, TSA PreCheck, or NEXUS application fees every 4 years.",
+          "value_amount": 120.0,
+          "currency_symbol": "$",
+          "reset_frequency": "quadrennial",
+          "reset_rule": "transaction_date",
+          "category": "other",
           "is_enrollment_required": false,
-          "notes": "Applied as statement credit after each qualifying purchase. Limit 4 per anniversary year."
+          "notes": "Resets 4 years after you use it."
         }
       ],
       "perks": [
         {
-          "name": "First & Second Checked Bag Free",
-          "description": "First two checked bags free on Southwest flights for the cardmember.",
+          "name": "First Checked Bag Free",
+          "description": "First checked bag free on Southwest flights for the cardmember and up to 8 companions on the same reservation.",
           "icon": "bag.fill"
+        },
+        {
+          "name": "Preferred Seat Selection",
+          "description": "Select a Preferred seat at booking at no additional charge, when available.",
+          "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Extra Legroom Seat Upgrades",
+          "description": "Unlimited complimentary upgrades to an Extra Legroom seat within 48 hours prior to departure, when available.",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "9,000 Anniversary Points",
           "description": "9,000 Rapid Rewards points each card anniversary, deposited to your Rapid Rewards account.",
           "icon": "gift.fill"
+        },
+        {
+          "name": "25% Back on In-flight Purchases",
+          "description": "25% back as a statement credit on in-flight drinks and Wi-Fi on Southwest flights.",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "Priority Group 5 Boarding",
@@ -6048,13 +6109,8 @@
         },
         {
           "name": "Tier Qualifying Points",
-          "description": "Earn 1,500 tier-qualifying points (TQPs) per $10,000 spent toward A-List status (no annual cap).",
+          "description": "Starting January 1, 2027, earn 1 Tier Qualifying Point (TQP) per $1 spent on purchases.",
           "icon": "crown.fill"
-        },
-        {
-          "name": "Global Entry / TSA PreCheck Credit",
-          "description": "Up to $120 every 4 years (this is a perpetual perk; the credit is statement-applied at time of fee charge).",
-          "icon": "creditcard"
         },
         {
           "name": "Trip Cancellation & Interruption",
@@ -6082,13 +6138,23 @@
       "benefits": [],
       "perks": [
         {
-          "name": "First & Second Checked Bag Free",
-          "description": "First two checked bags free on Southwest flights for the cardmember.",
+          "name": "First Checked Bag Free",
+          "description": "First checked bag free on Southwest flights for the cardmember and up to 8 companions on the same reservation.",
           "icon": "bag.fill"
+        },
+        {
+          "name": "Seat Selection (48 Hours)",
+          "description": "Select a Standard or Preferred seat within 48 hours prior to departure at no additional charge, when available.",
+          "icon": "airplane.circle.fill"
         },
         {
           "name": "6,000 Anniversary Points",
           "description": "6,000 Rapid Rewards points each card anniversary, deposited to your Rapid Rewards account.",
+          "icon": "gift.fill"
+        },
+        {
+          "name": "Annual 15% Flight Discount",
+          "description": "15% off promo code each card anniversary on a future Southwest flight booking (excludes Basic fare).",
           "icon": "gift.fill"
         },
         {
@@ -6100,6 +6166,11 @@
           "name": "Priority Group 5 Boarding",
           "description": "Group 5 boarding for the cardmember and up to 8 companions on the same reservation.",
           "icon": "airplane.circle.fill"
+        },
+        {
+          "name": "Tier Qualifying Points (TQPs)",
+          "description": "Starting January 1, 2027, earn 1 Tier Qualifying Point (TQP) per $1 spent on purchases.",
+          "icon": "crown.fill"
         },
         {
           "name": "Trip Cancellation & Interruption",
@@ -6797,6 +6868,11 @@
       "annual_fee": 0,
       "benefits": [],
       "perks": [
+        {
+          "name": "Closed to New Applicants",
+          "description": "Citi stopped accepting new applications for the Citi Custom Cash\u00ae Card as of May 28, 2026. Existing cardmembers retain their accounts and benefits.",
+          "icon": "creditcard"
+        },
         {
           "name": "5% on Top Eligible Spend Category",
           "description": "5% cash back automatically on the eligible category you spend most in each billing cycle (up to $500/month, then 1%).",
@@ -10928,7 +11004,7 @@
         {
           "id": "discover_it_quarterly",
           "name": "Quarterly 5% Cash Back Category",
-          "description": "Up to $75 cash-back bonus per quarter ($300/year max). Q4 2026 (Oct\u2013Dec): Restaurants, Entertainment, and Utilities. Earn 5% on up to $1,500 in combined spending each quarter (then 1%). Must activate each quarter via your Discover account.",
+          "description": "Up to $75 cash-back bonus per quarter ($300/year max). Q1 2027 (Jan\u2013Mar): Grocery Stores, Home Improvement Stores, and Department Stores. Earn 5% on up to $1,500 in combined spending each quarter (then 1%). Must activate each quarter via your Discover account.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "quarterly",
@@ -11101,7 +11177,7 @@
         {
           "id": "discover_it_student_quarterly",
           "name": "Quarterly 5% Cash Back Category",
-          "description": "Up to $75 cash-back bonus per quarter ($300/year max). Q4 2026 (Oct\u2013Dec): Restaurants, Entertainment, and Utilities. Earn 5% on up to $1,500 in combined spending each quarter (then 1%). Must activate each quarter via your Discover account.",
+          "description": "Up to $75 cash-back bonus per quarter ($300/year max). Q1 2027 (Jan\u2013Mar): Grocery Stores, Home Improvement Stores, and Department Stores. Earn 5% on up to $1,500 in combined spending each quarter (then 1%). Must activate each quarter via your Discover account.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "quarterly",
@@ -11184,7 +11260,7 @@
         {
           "id": "discover_nhl_quarterly",
           "name": "Quarterly 5% Cash Back Category",
-          "description": "Up to $75 cash-back bonus per quarter ($300/year max). Q4 2026 (Oct\u2013Dec): Restaurants, Entertainment, and Utilities. Earn 5% on up to $1,500 in combined spending each quarter (then 1%). Must activate each quarter via your Discover account.",
+          "description": "Up to $75 cash-back bonus per quarter ($300/year max). Q1 2027 (Jan\u2013Mar): Grocery Stores, Home Improvement Stores, and Department Stores. Earn 5% on up to $1,500 in combined spending each quarter (then 1%). Must activate each quarter via your Discover account.",
           "value_amount": 300.0,
           "currency_symbol": "$",
           "reset_frequency": "quarterly",
@@ -11297,7 +11373,7 @@
         },
         {
           "name": "High-Yield Savings",
-          "description": "Send Daily Cash to a high-yield Savings account (3.50% APY as of April 2026; max $1M balance).",
+          "description": "Send Daily Cash to a high-yield Savings account (3.75% APY as of December 16, 2026; max $1M balance).",
           "icon": "gift.fill"
         },
         {
